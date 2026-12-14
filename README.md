@@ -152,7 +152,7 @@ shasum -a 256 -c SHA256SUMS.txt
 - **Developer Portal**: [`suntek-docs`](https://github.com/SUNTEK-Official/suntek-docs)
 - **Release History**: [`CHANGELOG.md`](./CHANGELOG.md)
 - **Third-Party Notices**: [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)
-- **Technical Support**: [support@suntekai.com](mailto:support@suntekai.com) &middot; [Open an Issue](https://github.com/SUNTEK-Official/suntek-peripherals-docs/issues/new/choose)
+- **Technical Support**: [support@suntekai.com](mailto:support@suntekai.com)
 - **Security Disclosures**: See [`SECURITY.md`](https://github.com/SUNTEK-Official/.github/blob/main/SECURITY.md) or email [support@suntekai.com](mailto:support@suntekai.com)
 
 ---
